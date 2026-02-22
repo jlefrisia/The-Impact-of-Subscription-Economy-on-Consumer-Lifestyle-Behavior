@@ -1,0 +1,1 @@
+# The-Impact-of-Subscription-Economy-on-Consumer-Lifestyle-Behavior
